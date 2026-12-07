@@ -29,6 +29,8 @@ def run_archive(archive: Path, work: Path) -> Path:
         if not other.endswith(".pbg"):
             text = text.replace(other, str(extracted / other))
     text = text.replace("OUTPUT_DIR", str(output))
+    # the fixtures are process-bigraph-lang's, written for biosim-toolkit; this copy's steps live under its own root
+    text = text.replace("local:biosim_toolkit.", "local:biosim_toolkit_sbx.")
     core = allocate_core()
     for name, schema in standard_types.items():
         core.register_type(name, schema)

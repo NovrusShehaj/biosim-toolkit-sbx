@@ -1,5 +1,5 @@
 [project]
-name = "biosim-toolkit"
+name = "biosim-toolkit-sbx"
 version = "0.1.0"
 description = "Trusted utilities for process-bigraph simulations: SED-ML adapters, reports, data manipulation, visualization"
 readme = "README.md"
@@ -26,7 +26,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["biosim_toolkit"]
+packages = ["biosim_toolkit_sbx"]
 
 [tool.ruff]
 line-length = 120

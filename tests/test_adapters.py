@@ -4,8 +4,8 @@ import csv
 import json
 from pathlib import Path
 
-from biosim_toolkit.sedml import data_generators, plot_figure, write_report
-from biosim_toolkit.viz import write_figure
+from biosim_toolkit_sbx.sedml import data_generators, plot_figure, write_report
+from biosim_toolkit_sbx.viz import write_figure
 
 RESULT = {"time": [0.0, 1.0, 2.0, 3.0], "columns": ["A", "B"], "values": [[1, 10], [2, 20], [3, 30], [4, 40]]}
 

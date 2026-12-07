@@ -1,18 +1,23 @@
-# biosim-toolkit
+# biosim-toolkit-sbx
+
+> **An untrusted copy, for testing only.** This is biosim-toolkit 0.1.0 with its import root renamed to
+> `biosim_toolkit_sbx` and its distribution to `biosim-toolkit-sbx`. compose-api registers it as
+> `trust: untrusted` to exercise its sandbox path; it is never published to PyPI and never installed on HPC.
+> Use [biosim-toolkit](https://github.com/biosimulations/biosim-toolkit) itself for anything else.
 
 Trusted utilities for [process-bigraph](https://github.com/vivarium-collective/process-bigraph) simulations, collected
 in one package: the steps and functions that do not depend on any one simulator, reviewed and tested once.
 
 | Area | Module | What |
 | --- | --- | --- |
-| SED-ML adapters | `biosim_toolkit.sedml` | `DataGenerators`, `Report`, `Plots`: the solver-agnostic parts of a SED-ML task |
-| Data | `biosim_toolkit.data` | time courses as named series; linear combinations |
-| Reports | `biosim_toolkit.reports` | CSV tables |
-| Visualization | `biosim_toolkit.viz` | Plotly figures (JSON) |
+| SED-ML adapters | `biosim_toolkit_sbx.sedml` | `DataGenerators`, `Report`, `Plots`: the solver-agnostic parts of a SED-ML task |
+| Data | `biosim_toolkit_sbx.data` | time courses as named series; linear combinations |
+| Reports | `biosim_toolkit_sbx.reports` | CSV tables |
+| Visualization | `biosim_toolkit_sbx.viz` | Plotly figures (JSON) |
 
 Model adapters and format adapters join as their own subpackages.
 
-Steps are registered by process-bigraph's discovery under their defining module: `local:biosim_toolkit.sedml.Report`.
+Steps are registered by process-bigraph's discovery under their defining module: `local:biosim_toolkit_sbx.sedml.Report`.
 
 ## SED-ML
 

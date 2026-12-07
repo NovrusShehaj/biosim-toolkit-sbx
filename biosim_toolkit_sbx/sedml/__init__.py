@@ -9,7 +9,7 @@ solver (pbsim-common's COPASI or Tellurium step, or any step with the same face)
 - `Plots`: one Plotly figure (JSON, with data) per SED-ML plot.
 
 They are defined in this module because process-bigraph's discovery registers a class under its defining module:
-these are `local:biosim_toolkit.sedml.DataGenerators` and so on, the addresses process-bigraph-lang writes.
+these are `local:biosim_toolkit_sbx.sedml.DataGenerators` and so on, the addresses process-bigraph-lang writes.
 `numeric_result` is registered by the runner (pbest registers pbsim-common's standard types).
 """
 
@@ -21,9 +21,9 @@ from typing import Any, ClassVar
 
 from process_bigraph import Step
 
-from biosim_toolkit.data import linear_combinations, series_of
-from biosim_toolkit.reports import write_csv
-from biosim_toolkit.viz import line3d_figure, line_figure, write_figure
+from biosim_toolkit_sbx.data import linear_combinations, series_of
+from biosim_toolkit_sbx.reports import write_csv
+from biosim_toolkit_sbx.viz import line3d_figure, line_figure, write_figure
 
 #: The data generators' values by id; overwritten whole (bigraph-schema 1.0's map apply keeps only existing keys).
 DATA = "overwrite[map[string,list[float]]]"
